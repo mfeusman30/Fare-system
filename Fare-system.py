@@ -1,5 +1,5 @@
 # CS3 Pair Assessment: Fare System
-# Authors: (write your full names here)
+# Authors: Jeremiah J. Napoles
 # Section: 9-Sodium
 from abc import ABC, abstractmethod
 class Vehicle(ABC):
